@@ -1,0 +1,40 @@
+units           real
+
+boundary        p p p
+
+atom_style      atomic
+
+neighbor        1.0 bin
+
+neigh_modify    every 10 delay 0 check no
+
+read_data		72H2O.data
+
+pair_style	  deepmd   500w-nanoconfinement-DT.pb
+
+pair_coeff	  * *  C  C   O  O   H
+
+group	move	id		<>		481		699
+
+velocity      move 	create      298.15   	56456789
+
+fix             1   move  nvt temp 		298.15	 298.15 	1000  
+
+timestep        1
+
+thermo          100
+
+compute  myT  move  temp 
+
+thermo_style   custom step temp   etotal   pe     
+
+thermo_modify temp myT flush yes
+
+dump mydump1 all custom  500 coord.lammpstrj id type element x  y  z 
+
+dump_modify  mydump1 element C  C   O  O   H sort id
+
+run    5000000
+
+write_data    72H2O-5ns.data
+
