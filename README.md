@@ -1,6 +1,6 @@
 # CO2_Hydration
 
-This repository contains the data supporting the paper "Nonmonotonic CO2 Hydration Reactivity Driven by Hydration-Shell Restructuring across Confined Water States".
+This repository contains the data supporting the paper "Reaction-Compatible Solvent Preorganization Tracks Nonmonotonic CO2 Hydration Barriers across Confined Water State".
 
 ## Contents
 
