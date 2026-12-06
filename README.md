@@ -1,6 +1,6 @@
 # CO2_Hydration
 
-This repository contains the data supporting the paper "Reaction-Compatible Solvent Preorganization Tracks Nonmonotonic CO2 Hydration Barriers across Confined Water State".
+This repository contains the data supporting the paper "Reaction-Compatible Solvent Preorganization Tracks Nonmonotonic CO2 Hydration Barriers across Confined Water States".
 
 ## Contents
 
